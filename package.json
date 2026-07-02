@@ -1,0 +1,16 @@
+{
+  "name": "feature-flags",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:super-admin": "npm run dev --prefix super-admin-app",
+    "dev:admin": "npm run dev --prefix admin-app",
+    "dev:user": "npm run dev --prefix user-app",
+    "install:all": "npm install --prefix backend && npm install --prefix super-admin-app && npm install --prefix admin-app && npm install --prefix user-app",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:super-admin\" \"npm run dev:admin\" \"npm run dev:user\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
